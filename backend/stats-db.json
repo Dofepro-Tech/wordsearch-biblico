@@ -1,0 +1,25 @@
+{
+  "levels": {
+    "1": {
+      "attempts": 12,
+      "solved": 3,
+      "updatedAt": 1773669911437
+    },
+    "2": {
+      "attempts": 10,
+      "solved": 2,
+      "updatedAt": 1773667015711
+    },
+    "3": {
+      "attempts": 6,
+      "solved": 1,
+      "updatedAt": 1773667017395
+    },
+    "4": {
+      "attempts": 10,
+      "solved": 0,
+      "updatedAt": 1773668262837
+    }
+  },
+  "users": {}
+}
